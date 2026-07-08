@@ -1,0 +1,131 @@
+package v1;
+
+import java.util.HashSet;
+
+public class PlayerProfile {
+	private String username;
+	private String password;
+	private int lives; // [lives = 3 here] is eager assignment, assigned during loading .class file into the JVM
+	private int score;
+	private int level;
+	private int bestScore;
+	private long playTime; // milliseconds
+	private HashSet<String> topics;
+	
+	public PlayerProfile(String username, String password) {
+		// this allows for the constructor to put the value in for parameters to the class fields, to create object
+		this.username = username;
+		this.password = password;
+		lives = 3; // lazy assignment, assigned during creation of Object
+	}
+	
+	public void updateBestScore() {
+		if (score > bestScore) {
+			bestScore = score;
+		}
+	}
+	
+	public void displayStatus() {
+		System.out.println("Player: " + username);
+		System.out.println("Lives: " + lives);
+		System.out.println("Score: " + score);
+		System.out.println("Level: " + level);
+	}
+	
+	public boolean isAlive() {
+		return lives > 0;
+	}
+	
+	public void addPlayTime(long time) {
+		playTime += time;
+	}
+	
+	public void levelUp() {
+		level++;
+	}
+	
+	public void addScore(int points) {
+		score += points;
+	}
+	
+	public void loseLife() {
+		lives--;
+	}
+	
+	public HashSet<String> getTopics() {
+		return topics;
+	}
+	
+	public void setTopics(HashSet<String> topics) {
+		this.topics = topics;
+	}
+	
+	public boolean login(String username, String password) {
+		return this.username.equalsIgnoreCase(username) && this.password.equals(password);
+	}
+
+	@Override
+	public String toString() {
+		return "PlayerProfile [username=" + username + ", password=" + password + ", lives=" + lives + ", score="
+				+ score + ", level=" + level + ", bestScore=" + bestScore + ", playTime=" + playTime + ", topics="
+				+ topics + "]";
+	}
+
+	public String getUsername() {
+		return username;
+	}
+
+	public void setUsername(String username) {
+		this.username = username;
+	}
+
+	public String getPassword() {
+		return password;
+	}
+
+	public void setPassword(String password) {
+		this.password = password;
+	}
+
+	public int getLives() {
+		return lives;
+	}
+
+	public void setLives(int lives) {
+		this.lives = lives;
+	}
+
+	public int getScore() {
+		return score;
+	}
+
+	public void setScore(int score) {
+		this.score = score;
+	}
+
+	public int getLevel() {
+		return level;
+	}
+
+	public void setLevel(int level) {
+		this.level = level;
+	}
+
+	public int getBestScore() {
+		return bestScore;
+	}
+
+	public void setBestScore(int bestScore) {
+		this.bestScore = bestScore;
+	}
+
+	public long getPlayTime() {
+		return playTime;
+	}
+
+	public void setPlayTime(long playTime) {
+		this.playTime = playTime;
+	}
+	
+	
+}

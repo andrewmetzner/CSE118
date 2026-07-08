@@ -1,0 +1,15 @@
+package p2;
+
+public class MainDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		// no object created, this is static and only needs the class and method to be called
+		System.out.println("Type: " + Calculator.getType());
+		
+		Calculator calc = new Calculator();
+		
+	}
+
+}

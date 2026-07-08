@@ -1,0 +1,45 @@
+package v2;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.Scanner;
+
+public class Main {
+	// the scope of these objects need to be in the whole Main class and static access so static method can use them
+	static Scanner sc = new Scanner(System.in);
+	static HashSet<Question> questionPool = new HashSet<>(); // string class in HashSet is already built so we use Question class
+	static ArrayList<PlayerProfile> scoreboard = new ArrayList<>();
+
+	public static void main(String[] args) {
+		System.out.print("Register username: ");
+		String user = sc.nextLine();
+		System.out.print("Set your password: ");
+		String pass = sc.nextLine();
+		PlayerProfile player = new PlayerProfile(user, pass);
+		
+		System.out.println("\nSelect topics you're interested in (comma-separated): loops, inheritance, arithmetic, classes, expressions"); 
+		// CSE 118: variables, primitive variables, reference variables, boolean operators, relational operators, decisions (if), loops, arrays
+		// you can make this into use numbers like (1) topic1 , (2) topic2 , (3) topic3
+		
+		String[] inputTopics = sc.nextLine().toLowerCase().split(", ");
+		
+		HashSet<String> selectedTopics = new HashSet<>();
+		for (String t : inputTopics) {
+			selectedTopics.add(t.trim());
+		}
+		
+		player.setTopics(selectedTopics);
+		
+		LoadQuestions(); // static method
+		
+		long startGame = System.currentTimeMillis();
+		while (player.isAlive()) {
+			Question q = getRandomQuestion(player.getTopics()); // static method getRandomQuestion using PlayerProfile's getTopics method as parameter
+			if (q == null) break;
+			
+			
+		}
+		
+		}
+		
+	}

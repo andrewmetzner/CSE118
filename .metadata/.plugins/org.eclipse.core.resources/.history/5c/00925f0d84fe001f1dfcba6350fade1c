@@ -1,0 +1,30 @@
+package p2;
+
+public class Calculator {
+	// fields
+	// two kinds
+	
+	// 1. instance fields
+	private double n1;
+	private double n2;
+	
+	// 2. static fields
+	private static String type = "Simple Calculator";
+	
+	// methods
+	// 1. Constructor methods
+	public Calculator() {
+		n1 = 0.0;
+		n2 = 0.0;
+		type = "Basic Calculator";
+	}
+	
+	public Calculator(double n1, double n2) {
+		this.n1 = n1;
+		this.n2 = n2;
+		type = "Basic Calculator";
+	}
+	
+	
+	
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;p2.Loop&apos; to &apos;TriangleLoop&apos;&#x0D;&#x0A;- Original project: &apos;array_practice&apos;&#x0D;&#x0A;- Original element: &apos;p2.Loop&apos;&#x0D;&#x0A;- Renamed element: &apos;p2.TriangleLoop&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Loop&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;p2{Loop.java[Loop" matchStrategy="1" name="TriangleLoop" qualified="false" references="true" similarDeclarations="false" stamp="1747102605628" textual="false" version="1.0"/>
+</session>

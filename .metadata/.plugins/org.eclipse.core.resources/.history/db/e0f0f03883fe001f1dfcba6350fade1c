@@ -1,0 +1,15 @@
+package p2;
+
+public class Calculator {
+	// fields
+	// two kinds
+	
+	//1. instance fields
+	private double n1;
+	private double n2;
+	
+	//2. static fields
+	private static String type = "Simple Calculator";
+	
+	
+}

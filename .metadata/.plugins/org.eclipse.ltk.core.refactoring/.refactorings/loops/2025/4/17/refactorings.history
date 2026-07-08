@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;lecture21&apos; to &apos;lecture20&apos;&#x0D;&#x0A;- Original project: &apos;loops&apos;&#x0D;&#x0A;- Original element: &apos;loops/src/lecture21&apos;&#x0D;&#x0A;- Renamed element: &apos;loops/src/lecture20&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;lecture21&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;lecture21" name="lecture20" qualified="false" references="true" stamp="1745502100436" textual="false" version="1.0"/>
+</session>
